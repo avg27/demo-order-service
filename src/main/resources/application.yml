@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: demo-order-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  metrics:
+    tags:
+      service: order-api
